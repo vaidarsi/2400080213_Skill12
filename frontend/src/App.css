@@ -1,0 +1,129 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #efefef;
+}
+
+.app-bg {
+  min-height: 100vh;
+  padding: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.main-container {
+  width: 85%;
+  max-width: 1100px;
+  background: white;
+  border-radius: 30px;
+  padding: 40px 50px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+.main-title {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #1f2a44;
+}
+
+.tab-buttons {
+  display: flex;
+  gap: 0;
+  margin-bottom: 20px;
+}
+
+.tab {
+  padding: 12px 24px;
+  border: 1px solid #d0d7e2;
+  background: #f0f4f8;
+  color: #1f5fbf;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.active-tab {
+  background: #1f6fe5;
+  color: white;
+}
+
+.list-container h2,
+.form-container h2 {
+  color: #28344a;
+  margin-bottom: 20px;
+}
+
+.student-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background: white;
+}
+
+.student-table th,
+.student-table td {
+  border: 1px solid #dcdcdc;
+  padding: 14px;
+  text-align: left;
+}
+
+.student-table th {
+  background: #f3f5f7;
+  color: #333;
+}
+
+.edit-btn {
+  background-color: #1f6fe5;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  margin-right: 8px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.delete-btn {
+  background-color: #e53935;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.center-btn {
+  display: flex;
+  justify-content: center;
+  margin-top: 22px;
+}
+
+.add-new-btn,
+.submit-btn {
+  background-color: #2ea44f;
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.student-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 500px;
+  margin-top: 20px;
+}
+
+.student-form input {
+  padding: 12px;
+  border: 1px solid #cfcfcf;
+  border-radius: 5px;
+  font-size: 15px;
+}
+
+.no-data {
+  text-align: center;
+  color: #666;
+}
